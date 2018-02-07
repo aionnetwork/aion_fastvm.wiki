@@ -5,7 +5,7 @@ In this demonstration, we show you how to embed the Aion FastVM into your C/C++/
 You can get the shared libraries, which can be linked to your program later, via the following steps:
 
 ```
-sudo apt install build-essential llvm-5.0-dev openjdk-8-jdk
+sudo apt install build-essential llvm-4.0-dev
 git clone https://github.com/aionnetwork/aion_fastvm
 cd aion_fastvm
 make
@@ -196,3 +196,8 @@ LD_LIBRARY_PATH=${FASTVM_HOME}/dist ./a.out
 ### Java binding
 
 You can also integrate the Aion FastVM into your Java program via JNI. The `Callback` and `FastVM` classes are provided [here](https://github.com/aionnetwork/aion_fastvm/tree/master/modFastVM/src/org/aion/fastvm).
+
+To build the JNI wrapper, run
+```
+make jni
+```
